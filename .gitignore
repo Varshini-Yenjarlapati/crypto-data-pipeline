@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+.env
+
+# Ignore data files
+data/raw/
+data/processed/
+
+# Ignore logs
+logs/
